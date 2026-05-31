@@ -1,6 +1,16 @@
 plugins {
     id 'com.android.application'
     id 'org.jetbrains.kotlin.android'
+    id 'com.google.dagger.hilt.android'
+    id 'com.google.devtools.ksp'
+}
+
+def omdbApiKey = ""
+def localPropsFile = rootProject.file('local.properties')
+if (localPropsFile.exists()) {
+    def localProps = new Properties()
+    localProps.load(localPropsFile.newDataInputStream())
+    omdbApiKey = localProps.getProperty('omdb.api.key', '')
 }
 
 android {
@@ -13,6 +23,7 @@ android {
         targetSdk 34
         versionCode 1
         versionName "1.0"
+        buildConfigField "String", "OMDB_API_KEY", "\"${omdbApiKey}\""
     }
 
     buildTypes {
@@ -32,6 +43,7 @@ android {
 
     buildFeatures {
         compose true
+        buildConfig true
     }
 
     composeOptions {
@@ -53,9 +65,11 @@ dependencies {
     implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.7.0'
     implementation 'androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0'
     implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
-
-    // Required for SavedStateRegistryController in Service
     implementation 'androidx.savedstate:savedstate-ktx:1.2.1'
+
+    // Hilt
+    implementation 'com.google.dagger:hilt-android:2.50'
+    ksp 'com.google.dagger:hilt-compiler:2.50'
 
     // Networking
     implementation 'com.squareup.okhttp3:okhttp:4.12.0'

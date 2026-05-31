@@ -2,4 +2,47 @@
     <string name="app_name">Rating Bubble</string>
     <string name="accessibility_service_label">Netflix Rating Bubble</string>
     <string name="accessibility_service_description">Detects Netflix content pages and shows IMDB and Rotten Tomatoes ratings in a floating bubble.</string>
+    <string name="netflix_package" translatable="false">com.netflix.mediaclient</string>
+
+    <!-- Setup screen -->
+    <string name="setup_subtitle">IMDB &amp; RT ratings overlaid on Netflix</string>
+    <string name="setup_permissions_needed">Two permissions needed:</string>
+    <string name="setup_permission_overlay_title">Draw Over Apps</string>
+    <string name="setup_permission_overlay_description">Lets the bubble float on top of Netflix</string>
+    <string name="setup_permission_overlay_button">Grant in Settings</string>
+    <string name="setup_permission_accessibility_title">Accessibility Service</string>
+    <string name="setup_permission_accessibility_description">Reads Netflix screen to detect title pages</string>
+    <string name="setup_permission_accessibility_button">Enable in Settings</string>
+    <string name="setup_all_set_title">All set!</string>
+    <string name="setup_all_set_description">Open Netflix and browse to any movie or show to see the bubble.</string>
+    <string name="setup_how_it_works">HOW IT WORKS</string>
+    <string name="setup_step1_title">Open Netflix</string>
+    <string name="setup_step1_description">Navigate to any movie or series</string>
+    <string name="setup_step2_title">See the bubble</string>
+    <string name="setup_step2_description">A small ★ bubble appears in the corner</string>
+    <string name="setup_step3_title">Tap for ratings</string>
+    <string name="setup_step3_description">IMDB score, RT score &amp; top reviews</string>
+    <string name="setup_step4_title">Dismiss anytime</string>
+    <string name="setup_step4_description">Tap × to hide the bubble</string>
+    <string name="setup_test_bubble">Test Bubble (Breaking Bad)</string>
+    <string name="setup_footer">Open Netflix, navigate to any movie or series details page, and the bubble will appear automatically.</string>
+
+    <!-- Overlay notifications -->
+    <string name="notification_channel_name">Rating Bubble</string>
+    <string name="notification_title">Rating Bubble Active</string>
+    <string name="notification_text">Monitoring Netflix for title pages…</string>
+
+    <!-- Overlay UI -->
+    <string name="bubble_dismiss">Dismiss</string>
+    <string name="panel_close">Close</string>
+    <string name="loading_ratings">Fetching ratings…</string>
+    <string name="error_ratings_title">Could not load ratings</string>
+    <string name="awards_label">🏆 Awards</string>
+    <string name="awards_empty">No awards information available.</string>
+    <string name="critics_consensus_label">🍅 Critics Consensus</string>
+    <string name="reviews_label">⭐ Top IMDB Reviews</string>
+    <string name="imdb_label">IMDb</string>
+    <string name="rt_label">Rotten Tomatoes</string>
+    <string name="rating_not_available">N/A</string>
+    <string name="rating_out_of_ten">/10</string>
 </resources>

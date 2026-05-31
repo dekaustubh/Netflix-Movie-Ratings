@@ -1,0 +1,4 @@
+# Copy to local.properties and set your SDK path + OMDb API key.
+# Get a free key at https://www.omdbapi.com/apikey.aspx
+sdk.dir=/path/to/Android/sdk
+omdb.api.key=your_omdb_api_key_here
