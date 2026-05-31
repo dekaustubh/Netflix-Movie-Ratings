@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Rating Bubble</string>
+    <string name="accessibility_service_label">Netflix Rating Bubble</string>
+    <string name="accessibility_service_description">Detects Netflix content pages and shows IMDB and Rotten Tomatoes ratings in a floating bubble.</string>
+</resources>
